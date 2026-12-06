@@ -1,0 +1,27 @@
+ORIGINAL RESOURCES: ImSwordQueen for the 21H2to7 7TSP Icon Pack
+PREVIOUS PANE7 RELEASES: travis (travy-patty), kfh83, ImSwordQueen
+NTMU ADAPTATION: Geography Nerd (ageographynerd19)
+SHELL32.DLL.MUI RESOURCES: ThatThomasDude
+-----------------------
+DESCRIPTION: This pack includes general resources from Windows 7, for Windows 10. en-US (US English) only.
+
+NOTE: When done applying, head up top on the "Tools" menu, select "Clear Icon Cache", and preferably reboot your machine to see all the changes.
+
+CHANGES FROM 1.2.7
+- Started over pretty much from scratch with a new base
+- Removed Snipping Tool Resources, see SnippingToolEx for that
+- Fixed shell32.dll.mun
+- New Approach to Branding patches (winbrand.dll)
+- And more!
+
+CHANGES FROM 1.2.5 (thx. ISQ):
+- Added 7 Device Manager
+- Fixed disabled up icon in Explorer
+
+CHANGES FROM 1.2:
+- Ported to NTMU from 7TSP
+- Touch-ups to shell32.dll.mui
+- Branding options (including licenses)
+- Inclusion of regedit.exe icon
+
+Enjoy!
